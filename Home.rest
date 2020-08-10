@@ -8,11 +8,25 @@ The authoritative Repository is located at the `CICE Consortium <https://github.
 
 **Namelist**::
 
-The CICE6 ice_in_template located in the ufs-s2s-model repository ``parm`` subdirectory should be used as the base namelist. 
+The CICE6 ice_in_template located in the ufs-s2s-model repository ``parm`` subdirectory should be used as the base namelist. Note the CICE6 includes a new icefields namelist for the floe-size distribution ``icefields_fsd_nml``.
 
-Model resources can be set at run time using the following settings:
+Values in the ice_in_template which are set using the regression test scripts are::
 
-**domain_nml**::
+    year_init      = YEAR_INIT
+    istep0         = ISTEP0
+    dt             = DT_CICE
+    runtype        = 'RUNTYPE'
+    runid          = 'RUNID'
+    restart_ext    = RESTART_EXT
+    use_restart_time = USE_RESTART_TIME
+    dumpfreq       = 'DUMPFREQ'
+    dumpfreq_n     = DUMPFREQ_N
+    hist_avg       = CICE_HIST_AVG
+    grid_file    = 'CICEGRID'
+    kmt_file     = 'CICEMASK'    
+    update_ocn_f    = FRAZIL_FWSALT
+
+In CICE6, model run-time resources can be set at run time using the following settings in ``domain_nml``::
 
     processor_shape   = 'slenderX2'
     nprocs            = NPROC_ICE
@@ -22,7 +36,7 @@ Model resources can be set at run time using the following settings:
     block_size_y      = BLCKY
     max_blocks        = -1
 
-Where::
+where::
  
   np2=NPROC_ICE/2 
   BLCKX=NX_GLB/np2
