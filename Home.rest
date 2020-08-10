@@ -1,10 +1,16 @@
-The CICE6 ice_in_template located in the ufs-s2s-model repository parm subdirectory should be used as the base namelist. In that file, the following variables are modified or set at run time from the default_vars.sh:
+**Resources**::
 
-**setup_nml**::
+The authoritative Repository is located at the `CICE Consortium <https://github.com/CICE-Consortium/CICE/>`_
 
-    restart_ext    = RESTART_EXT
-    restart_coszen = .true.
-    use_restart_time = USE_RESTART_TIME
+`Documentation <https://cice-consortium-cice.readthedocs.io/en/master/>`_
+
+`Wiki <https://github.com/CICE-Consortium/CICE/wiki>`_
+
+**Namelist**::
+
+The CICE6 ice_in_template located in the ufs-s2s-model repository ``parm`` subdirectory should be used as the base namelist. 
+
+Model resources can be set at run time using the following settings:
 
 **domain_nml**::
 
@@ -24,7 +30,4 @@ Where::
 
 and NX_GLB and NY_GLB are the domain size in the x and y directions.
 
-**forcing_nml**::
-
-    update_ocn_f    = FRAZIL_FWSALT
 
