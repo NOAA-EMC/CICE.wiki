@@ -26,6 +26,10 @@ Values in the ice_in_template which are set using the regression test scripts ar
     kmt_file     = 'CICEMASK'    
     update_ocn_f    = FRAZIL_FWSALT
 
+There is a new namelist setting used for specifying whether the coszen of the zenith angle is read from the restart file::
+
+    restart_coszen = .true.
+
 In CICE6, model run-time resources can be set at run time using the following settings in ``domain_nml``::
 
     processor_shape   = 'slenderX2'
