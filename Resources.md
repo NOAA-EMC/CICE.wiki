@@ -1,0 +1,1 @@
+Model documentation is hosted at [CICE documentation](https://cice-consortium-cice.readthedocs.io/en/master/)
