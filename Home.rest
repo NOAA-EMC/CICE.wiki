@@ -26,7 +26,7 @@ Values in the ice_in_template which are set using the regression test scripts ar
     kmt_file     = 'CICEMASK'    
     update_ocn_f    = FRAZIL_FWSALT
 
-There is a new setting in ``setup_nml`` used for specifying whether the coszen of the zenith angle is read from the restart file::
+There is a new setting in ``forcing_nml`` used for specifying whether the coszen of the zenith angle is read from the restart file::
 
     restart_coszen = .true.
 
