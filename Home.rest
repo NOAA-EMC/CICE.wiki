@@ -51,6 +51,8 @@ In CICE6, model run-time resources can be set at run time. Dave Bailey at NCAR h
   go up in processors it might also be useful to have OpenMP threading. In this case you would have more than one block per processor and 
   max_blocks would need to be increased.
 
+More information about decomposition choices and performance can be found in the `CICE documentation <https://cice-consortium-cice.readthedocs.io/en/master/user_guide/ug_implementation.html?highlight=domain_nml#performance>`_.
+
 For the regresson tests, the following settings in ``domain_nml`` are used::
 
     processor_shape   = 'slenderX2'
