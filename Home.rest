@@ -8,7 +8,7 @@ The authoritative repository is located at the `CICE Consortium <https://github.
 
 **Namelist**::
 
-The CICE6 ice_in_template located in the ufs-s2s-model repository ``parm`` subdirectory should be used as the base namelist (note: until CICE6 is committed to UFS-S2S, the cice6 namelist can be found `here <https://github.com/DeniseWorthen/ufs-s2s-model/blob/feature/cice6/parm/ice_in_template>`_). Note the CICE6 namelist includes a new icefields namelist for the floe-size distribution ``icefields_fsd_nml``.
+The CICE6 ice_in_template located in the ufs-s2s-model repository ``parm`` subdirectory should be used as the base namelist. 
 
 Values in the ice_in_template are set using values in ``default_vars`` or within the individual test (in tests/tests/``test.IN`` file) if non-default values are desired. The values which have optional settings in the regression test scripts are::
 
